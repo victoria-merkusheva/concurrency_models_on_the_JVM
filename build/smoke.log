@@ -1,0 +1,477 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.BlockingIoBenchmark.coroutinesDispatchersIo
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 0,00% complete, ETA 00:00:20
+# Fork: 1 of 1
+Iteration   1: 263,611 ms/op
+
+
+Result "bench.BlockingIoBenchmark.coroutinesDispatchersIo":
+  263,611 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.BlockingIoBenchmark.coroutinesVirtualThreadDispatcher
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 5,00% complete, ETA 00:00:25
+# Fork: 1 of 1
+Iteration   1: 17,144 ms/op
+
+
+Result "bench.BlockingIoBenchmark.coroutinesVirtualThreadDispatcher":
+  17,144 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.BlockingIoBenchmark.platformThreadPool200
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 10,00% complete, ETA 00:00:23
+# Fork: 1 of 1
+Iteration   1: 82,577 ms/op
+
+
+Result "bench.BlockingIoBenchmark.platformThreadPool200":
+  82,577 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.BlockingIoBenchmark.reactorBoundedElastic
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 15,00% complete, ETA 00:00:22
+# Fork: 1 of 1
+Iteration   1: 157,717 ms/op
+
+
+Result "bench.BlockingIoBenchmark.reactorBoundedElastic":
+  157,717 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.BlockingIoBenchmark.virtualThreads
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 20,00% complete, ETA 00:00:21
+# Fork: 1 of 1
+Iteration   1: 16,894 ms/op
+
+
+Result "bench.BlockingIoBenchmark.virtualThreads":
+  16,894 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CancellationBenchmark.coroutines
+# Parameters: (tasks = 1000)
+
+# Run progress: 25,00% complete, ETA 00:00:19
+# Fork: 1 of 1
+Iteration   1: 2,591 ms/op
+
+
+Result "bench.CancellationBenchmark.coroutines":
+  2,591 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CancellationBenchmark.reactor
+# Parameters: (tasks = 1000)
+
+# Run progress: 30,00% complete, ETA 00:00:18
+# Fork: 1 of 1
+Iteration   1: 0,306 ms/op
+
+
+Result "bench.CancellationBenchmark.reactor":
+  0,306 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CancellationBenchmark.virtualThreads
+# Parameters: (tasks = 1000)
+
+# Run progress: 35,00% complete, ETA 00:00:16
+# Fork: 1 of 1
+Iteration   1: 2,911 ms/op
+
+
+Result "bench.CancellationBenchmark.virtualThreads":
+  2,911 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CpuBoundBenchmark.coroutinesDefault
+# Parameters: (cpuTokens = 100000, tasks = 1000)
+
+# Run progress: 40,00% complete, ETA 00:00:15
+# Fork: 1 of 1
+Iteration   1: 22,594 ms/op
+
+
+Result "bench.CpuBoundBenchmark.coroutinesDefault":
+  22,594 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CpuBoundBenchmark.platformThreadPoolPerCore
+# Parameters: (cpuTokens = 100000, tasks = 1000)
+
+# Run progress: 45,00% complete, ETA 00:00:14
+# Fork: 1 of 1
+Iteration   1: 27,519 ms/op
+
+
+Result "bench.CpuBoundBenchmark.platformThreadPoolPerCore":
+  27,519 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CpuBoundBenchmark.reactorParallel
+# Parameters: (cpuTokens = 100000, tasks = 1000)
+
+# Run progress: 50,00% complete, ETA 00:00:12
+# Fork: 1 of 1
+Iteration   1: 39,634 ms/op
+
+
+Result "bench.CpuBoundBenchmark.reactorParallel":
+  39,634 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.CpuBoundBenchmark.virtualThreads
+# Parameters: (cpuTokens = 100000, tasks = 1000)
+
+# Run progress: 55,00% complete, ETA 00:00:11
+# Fork: 1 of 1
+Iteration   1: 28,782 ms/op
+
+
+Result "bench.CpuBoundBenchmark.virtualThreads":
+  28,782 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.FanOutBenchmark.coroutines
+# Parameters: (requests = 1000)
+
+# Run progress: 60,00% complete, ETA 00:00:10
+# Fork: 1 of 1
+Iteration   1: 48,965 ms/op
+
+
+Result "bench.FanOutBenchmark.coroutines":
+  48,965 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.FanOutBenchmark.reactor
+# Parameters: (requests = 1000)
+
+# Run progress: 65,00% complete, ETA 00:00:09
+# Fork: 1 of 1
+Iteration   1: 52,133 ms/op
+
+
+Result "bench.FanOutBenchmark.reactor":
+  52,133 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.FanOutBenchmark.virtualThreads
+# Parameters: (requests = 1000)
+
+# Run progress: 70,00% complete, ETA 00:00:07
+# Fork: 1 of 1
+Iteration   1: 42,951 ms/op
+
+
+Result "bench.FanOutBenchmark.virtualThreads":
+  42,951 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.NonBlockingWaitBenchmark.coroutines
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 75,00% complete, ETA 00:00:06
+# Fork: 1 of 1
+Iteration   1: 19,304 ms/op
+
+
+Result "bench.NonBlockingWaitBenchmark.coroutines":
+  19,304 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.NonBlockingWaitBenchmark.reactor
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 80,00% complete, ETA 00:00:05
+# Fork: 1 of 1
+Iteration   1: 18,406 ms/op
+
+
+Result "bench.NonBlockingWaitBenchmark.reactor":
+  18,406 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.NonBlockingWaitBenchmark.virtualThreads
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 85,00% complete, ETA 00:00:03
+# Fork: 1 of 1
+Iteration   1: 16,367 ms/op
+
+
+Result "bench.NonBlockingWaitBenchmark.virtualThreads":
+  16,367 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.PinningBenchmark.virtualThreadsSleepInsideReentrantLock
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 90,00% complete, ETA 00:00:02
+# Fork: 1 of 1
+Iteration   1: 16,872 ms/op
+
+
+Result "bench.PinningBenchmark.virtualThreadsSleepInsideReentrantLock":
+  16,872 ms/op
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.12.1, OpenJDK 64-Bit Server VM, 21.0.12.1+1-LTS
+# VM invoker: C:\Users\User\.jdks\ms-21.0.12.1\bin\java.exe
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: <none>
+# Measurement: 1 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: bench.PinningBenchmark.virtualThreadsSleepInsideSynchronized
+# Parameters: (delayMs = 10, tasks = 1000)
+
+# Run progress: 95,00% complete, ETA 00:00:01
+# Fork: 1 of 1
+Iteration   1: 1326,100 ms/op
+
+
+Result "bench.PinningBenchmark.virtualThreadsSleepInsideSynchronized":
+  1326,100 ms/op
+
+
+# Run complete. Total time: 00:00:26
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                (cpuTokens)  (delayMs)  (requests)  (tasks)  Mode  Cnt     Score   Error  Units
+BlockingIoBenchmark.coroutinesDispatchersIo                      N/A         10         N/A     1000  avgt        263,611          ms/op
+BlockingIoBenchmark.coroutinesVirtualThreadDispatcher            N/A         10         N/A     1000  avgt         17,144          ms/op
+BlockingIoBenchmark.platformThreadPool200                        N/A         10         N/A     1000  avgt         82,577          ms/op
+BlockingIoBenchmark.reactorBoundedElastic                        N/A         10         N/A     1000  avgt        157,717          ms/op
+BlockingIoBenchmark.virtualThreads                               N/A         10         N/A     1000  avgt         16,894          ms/op
+CancellationBenchmark.coroutines                                 N/A        N/A         N/A     1000  avgt          2,591          ms/op
+CancellationBenchmark.reactor                                    N/A        N/A         N/A     1000  avgt          0,306          ms/op
+CancellationBenchmark.virtualThreads                             N/A        N/A         N/A     1000  avgt          2,911          ms/op
+CpuBoundBenchmark.coroutinesDefault                           100000        N/A         N/A     1000  avgt         22,594          ms/op
+CpuBoundBenchmark.platformThreadPoolPerCore                   100000        N/A         N/A     1000  avgt         27,519          ms/op
+CpuBoundBenchmark.reactorParallel                             100000        N/A         N/A     1000  avgt         39,634          ms/op
+CpuBoundBenchmark.virtualThreads                              100000        N/A         N/A     1000  avgt         28,782          ms/op
+FanOutBenchmark.coroutines                                       N/A        N/A        1000      N/A  avgt         48,965          ms/op
+FanOutBenchmark.reactor                                          N/A        N/A        1000      N/A  avgt         52,133          ms/op
+FanOutBenchmark.virtualThreads                                   N/A        N/A        1000      N/A  avgt         42,951          ms/op
+NonBlockingWaitBenchmark.coroutines                              N/A         10         N/A     1000  avgt         19,304          ms/op
+NonBlockingWaitBenchmark.reactor                                 N/A         10         N/A     1000  avgt         18,406          ms/op
+NonBlockingWaitBenchmark.virtualThreads                          N/A         10         N/A     1000  avgt         16,367          ms/op
+PinningBenchmark.virtualThreadsSleepInsideReentrantLock          N/A         10         N/A     1000  avgt         16,872          ms/op
+PinningBenchmark.virtualThreadsSleepInsideSynchronized           N/A         10         N/A     1000  avgt       1326,100          ms/op
+
+Benchmark result is saved to build/smoke.csv

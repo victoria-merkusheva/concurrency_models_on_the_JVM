@@ -1,0 +1,21 @@
+> Task :jmh-bench:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jmh-bench:compileKotlin UP-TO-DATE
+> Task :jmh-bench:compileJava NO-SOURCE
+> Task :jmh-bench:processResources NO-SOURCE
+> Task :jmh-bench:classes UP-TO-DATE
+> Task :jmh-bench:jar UP-TO-DATE
+> Task :jmh-bench:compileTestKotlin NO-SOURCE
+> Task :jmh-bench:compileTestJava NO-SOURCE
+> Task :jmh-bench:processTestResources NO-SOURCE
+> Task :jmh-bench:testClasses UP-TO-DATE
+> Task :jmh-bench:compileJmhKotlin UP-TO-DATE
+> Task :jmh-bench:compileJmhJava NO-SOURCE
+> Task :jmh-bench:processJmhResources NO-SOURCE
+> Task :jmh-bench:jmhClasses UP-TO-DATE
+> Task :jmh-bench:jmhRunBytecodeGenerator UP-TO-DATE
+> Task :jmh-bench:jmhCompileGeneratedClasses UP-TO-DATE
+> Task :jmh-bench:jmhJar UP-TO-DATE
+> Task :jmh-bench:jmh
+
+BUILD SUCCESSFUL in 14m 52s
+7 actionable tasks: 1 executed, 6 up-to-date

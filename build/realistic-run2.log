@@ -1,0 +1,38 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :jmh-bench:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jmh-bench:processResources NO-SOURCE
+> Task :jmh-bench:compileKotlin
+> Task :jmh-bench:compileJava NO-SOURCE
+> Task :jmh-bench:classes UP-TO-DATE
+
+> Task :jmh-bench:realistic
+Downstream listening on 127.0.0.1:55426
+=== virtualThreads
+virtualThreads    500 rps -> ok 498/s  p50 66.7  p99 81.9  p99.9 87.4  max 97.5 ms  errors 0  unfinished 0  cpu 13%  threads 21
+virtualThreads   1000 rps -> ok 996/s  p50 67.5  p99 81.6  p99.9 88.4  max 97.7 ms  errors 0  unfinished 0  cpu 13%  threads 21
+virtualThreads   2000 rps -> ok 1993/s  p50 67.7  p99 81.9  p99.9 88.8  max 99.3 ms  errors 0  unfinished 0  cpu 20%  threads 21
+virtualThreads   3000 rps -> ok 1830/s  p50 181.0  p99 11474.2  p99.9 14091.1  max 15317.4 ms  errors 14539  unfinished 0  cpu 40%  threads 21  first error: ConnectException: null
+virtualThreads   4000 rps -> ok 2533/s  p50 3432.0  p99 5518.1  p99.9 6273.8  max 7139.0 ms  errors 20670  unfinished 0  cpu 35%  threads 21  first error: TimeoutException: DB pool exhausted: no connection within 2000 ms
+=== virtualThreadsDefaultHttpExecutor
+virtualThreadsDefaultHttpExecutor   500 rps -> ok 498/s  p50 66.2  p99 85.3  p99.9 185.1  max 192.0 ms  errors 0  unfinished 0  cpu 14%  threads 202
+virtualThreadsDefaultHttpExecutor  1000 rps -> ok 996/s  p50 67.9  p99 81.8  p99.9 89.6  max 97.3 ms  errors 0  unfinished 0  cpu 15%  threads 202
+virtualThreadsDefaultHttpExecutor  2000 rps -> ok 1991/s  p50 69.5  p99 84.3  p99.9 91.4  max 99.9 ms  errors 0  unfinished 0  cpu 20%  threads 175
+virtualThreadsDefaultHttpExecutor  3000 rps -> ok 2846/s  p50 2135.8  p99 2875.4  p99.9 3732.4  max 3949.7 ms  errors 0  unfinished 0  cpu 35%  threads 658
+virtualThreadsDefaultHttpExecutor  4000 rps -> ok 3000/s  p50 2680.7  p99 4934.5  p99.9 6400.1  max 7805.9 ms  errors 11647  unfinished 0  cpu 30%  threads 886  first error: TimeoutException: DB pool exhausted: no connection within 2000 ms
+=== reactor
+reactor           500 rps -> ok 498/s  p50 61.8  p99 72.9  p99.9 79.9  max 88.2 ms  errors 0  unfinished 0  cpu 10%  threads 153
+reactor          1000 rps -> ok 996/s  p50 64.6  p99 73.4  p99.9 74.7  max 76.0 ms  errors 0  unfinished 0  cpu 12%  threads 153
+reactor          2000 rps -> ok 1993/s  p50 60.3  p99 73.4  p99.9 75.2  max 83.1 ms  errors 0  unfinished 0  cpu 13%  threads 153
+reactor          3000 rps -> ok 2987/s  p50 64.0  p99 74.5  p99.9 79.7  max 90.7 ms  errors 0  unfinished 0  cpu 17%  threads 153
+reactor          4000 rps -> ok 3169/s  p50 2513.4  p99 5178.3  p99.9 5280.8  max 5325.8 ms  errors 0  unfinished 0  cpu 18%  threads 153
+=== coroutines
+coroutines        500 rps -> ok 498/s  p50 64.3  p99 74.1  p99.9 94.8  max 104.0 ms  errors 0  unfinished 0  cpu 12%  threads 588
+coroutines       1000 rps -> ok 997/s  p50 63.1  p99 77.0  p99.9 89.2  max 101.0 ms  errors 0  unfinished 0  cpu 17%  threads 588
+coroutines       2000 rps -> ok 1993/s  p50 63.2  p99 85.1  p99.9 101.3  max 114.8 ms  errors 0  unfinished 0  cpu 23%  threads 238
+coroutines       3000 rps -> ok 2989/s  p50 68.1  p99 98.5  p99.9 116.2  max 135.0 ms  errors 0  unfinished 0  cpu 30%  threads 386
+coroutines       4000 rps -> ok 3387/s  p50 1801.1  p99 3562.6  p99.9 3600.0  max 3612.2 ms  errors 0  unfinished 0  cpu 28%  threads 389
+Results: C:\Users\User\IdeaProjects\concurrency-bench\jmh-bench\build\results\realistic\realistic-jdk21.csv
+
+BUILD SUCCESSFUL in 11m 22s
+2 actionable tasks: 2 executed

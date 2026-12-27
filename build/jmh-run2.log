@@ -1,0 +1,23 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :jmh-bench:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :jmh-bench:compileKotlin UP-TO-DATE
+> Task :jmh-bench:compileJava NO-SOURCE
+> Task :jmh-bench:processResources NO-SOURCE
+> Task :jmh-bench:classes UP-TO-DATE
+> Task :jmh-bench:jar
+> Task :jmh-bench:compileTestKotlin NO-SOURCE
+> Task :jmh-bench:compileTestJava NO-SOURCE
+> Task :jmh-bench:processTestResources NO-SOURCE
+> Task :jmh-bench:testClasses UP-TO-DATE
+> Task :jmh-bench:processJmhResources NO-SOURCE
+> Task :jmh-bench:compileJmhKotlin
+> Task :jmh-bench:compileJmhJava NO-SOURCE
+> Task :jmh-bench:jmhClasses UP-TO-DATE
+> Task :jmh-bench:jmhRunBytecodeGenerator
+> Task :jmh-bench:jmhCompileGeneratedClasses
+> Task :jmh-bench:jmhJar
+> Task :jmh-bench:jmh
+
+BUILD SUCCESSFUL in 15m 50s
+7 actionable tasks: 6 executed, 1 up-to-date

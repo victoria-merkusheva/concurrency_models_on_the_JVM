@@ -1,0 +1,21 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99,9%)","Unit","Param: cpuTokens","Param: delayMs","Param: requests","Param: tasks"
+"bench.BlockingIoBenchmark.coroutinesDispatchersIo","avgt",1,1,"263,611300",NaN,"ms/op",,10,,1000
+"bench.BlockingIoBenchmark.coroutinesVirtualThreadDispatcher","avgt",1,1,"17,143714",NaN,"ms/op",,10,,1000
+"bench.BlockingIoBenchmark.platformThreadPool200","avgt",1,1,"82,577431",NaN,"ms/op",,10,,1000
+"bench.BlockingIoBenchmark.reactorBoundedElastic","avgt",1,1,"157,717471",NaN,"ms/op",,10,,1000
+"bench.BlockingIoBenchmark.virtualThreads","avgt",1,1,"16,893947",NaN,"ms/op",,10,,1000
+"bench.CancellationBenchmark.coroutines","avgt",1,1,"2,591396",NaN,"ms/op",,,,1000
+"bench.CancellationBenchmark.reactor","avgt",1,1,"0,305858",NaN,"ms/op",,,,1000
+"bench.CancellationBenchmark.virtualThreads","avgt",1,1,"2,910960",NaN,"ms/op",,,,1000
+"bench.CpuBoundBenchmark.coroutinesDefault","avgt",1,1,"22,594282",NaN,"ms/op",100000,,,1000
+"bench.CpuBoundBenchmark.platformThreadPoolPerCore","avgt",1,1,"27,519419",NaN,"ms/op",100000,,,1000
+"bench.CpuBoundBenchmark.reactorParallel","avgt",1,1,"39,634069",NaN,"ms/op",100000,,,1000
+"bench.CpuBoundBenchmark.virtualThreads","avgt",1,1,"28,782342",NaN,"ms/op",100000,,,1000
+"bench.FanOutBenchmark.coroutines","avgt",1,1,"48,964848",NaN,"ms/op",,,1000,
+"bench.FanOutBenchmark.reactor","avgt",1,1,"52,133135",NaN,"ms/op",,,1000,
+"bench.FanOutBenchmark.virtualThreads","avgt",1,1,"42,951275",NaN,"ms/op",,,1000,
+"bench.NonBlockingWaitBenchmark.coroutines","avgt",1,1,"19,303754",NaN,"ms/op",,10,,1000
+"bench.NonBlockingWaitBenchmark.reactor","avgt",1,1,"18,405560",NaN,"ms/op",,10,,1000
+"bench.NonBlockingWaitBenchmark.virtualThreads","avgt",1,1,"16,367402",NaN,"ms/op",,10,,1000
+"bench.PinningBenchmark.virtualThreadsSleepInsideReentrantLock","avgt",1,1,"16,872015",NaN,"ms/op",,10,,1000
+"bench.PinningBenchmark.virtualThreadsSleepInsideSynchronized","avgt",1,1,"1326,100300",NaN,"ms/op",,10,,1000
